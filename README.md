@@ -34,7 +34,7 @@ Important: this application uses various AWS services and there are costs associ
     ```
 1. Change directory to the pattern directory:
     ```
-    cd sample-multi-account-central-apigw-with-private-apigw-targets
+    cd sample-multi-account-central-apigw-with-private-apigw-targets/src
     ```
 1. Install dependencies:
     ```
