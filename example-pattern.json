@@ -15,7 +15,7 @@
   "gitHub": {
     "template": {
       "repoURL": "https://github.com/aws-samples/sample-multi-account-central-apigw-with-private-apigw-targets",
-      "templateURL": "aws-samples/multi-account-central-api-private-apigw-targets-cdk-typescript/src",
+      "templateURL": "repos/multi-account-central-api-private-apigw-targets",
       "projectFolder": "sample-multi-account-central-apigw-with-private-apigw-targets",
       "templateFile": "src/bin/central-api-private-targets.ts"
     }

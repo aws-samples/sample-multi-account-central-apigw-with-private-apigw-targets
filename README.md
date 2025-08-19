@@ -2,7 +2,7 @@
 
 This CDK template implements an Amazon API Gateway REST API, as a front door for private API Gateway services residing in separate AWS accounts. This pattern allows for centralized governance and security and provides flexibility to development teams to develop their applications in their own accounts.
 
-Learn more about this pattern at Serverless Land Patterns: << Add the live URL here >>
+Learn more about this pattern at Serverless Land Sample Applications: https://serverlessland.com/repos/multi-account-central-api-private-apigw-targets
 
 Important: this application uses various AWS services and there are costs associated with these services after the Free Tier usage - please see the [AWS Pricing page](https://aws.amazon.com/pricing/) for details. You are responsible for any AWS costs incurred. No warranty is implied in this example.
 
@@ -219,3 +219,7 @@ See [CONTRIBUTING](CONTRIBUTING.md#security-issue-notifications) for more inform
 
 This library is licensed under the MIT-0 License. See the LICENSE file.
 
+----
+Copyright 2024 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+
+SPDX-License-Identifier: MIT-0
